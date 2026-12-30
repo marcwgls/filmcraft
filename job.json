@@ -1,0 +1,16 @@
+{
+ "repo": "filmcraft",
+ "art": "test",
+ "release": false,
+ "mit_main": true,
+ "pakete": [
+  "filmcraft-render",
+  "filmcraft-dng"
+ ],
+ "os": [
+  "linux"
+ ],
+ "fix": [],
+ "neu": [],
+ "pr": 4294
+}
